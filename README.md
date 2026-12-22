@@ -8,7 +8,6 @@ Systems and AI engineer building low-latency native desktop agents, multi-lane o
 
 | Project | Stack | Summary | Status |
 |---|---|---|---|
-| **AeroDive** | `Rust 2024` · `Win32 / COM / WinRT` | Native 15 MiB Windows 11 desktop AI agent with a 4-lane parallel DAG orchestrator (`Windows.Graphics.Capture`, cached COM `IUIAutomation`, multiplexed Chrome CDP, concurrent ACP agents). Measured `0.14 ms` zero-copy frame probe, `0.15 ms` global killswitch, and `0 px` cursor drift in background mode. | Private · v0.1.0 ready |
 | **DegenView / PyPine** | `Rust` · `Python` | Quantitative charting and strategy platform with a native Pine AI/News/ML bridge and reinforcement-learning reward shaping. | Private |
 | **HarmonyCut AI** | `Python` | Broadcast-style AI video editing and NLE workstation. | Private |
 | **Inpenso 2027** | `HTML` · `Local-First` | Local-first personal finance ledger and daily operating system. | Private |
